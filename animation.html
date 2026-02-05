@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      button {
+        background-color: darkmagenta;
+        color: white;
+        width: 100px;
+        border-radius: 5px;
+        height: 30px;
+        font-weight: bold;
+        animation-name: knapp;
+        animation-duration: 2s;
+        animation-iteration-count: infinite;
+      }
+      @keyframes knapp {
+        50% {
+          transform: scale(2);
+        }
+      }
+      #box {
+        background-color: blue;
+        height: 50px;
+        width: 50px;
+        margin-top: 50vh;
+        animation-name: kub;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+        animation-direction:alternate-reverse;
+      }
+      @keyframes kub {
+        from {
+            transform: translateX(520px);
+        }
+        to{
+            transform: translateX(-520px);
+        }
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <button>Klicka här</button>
+    <div id="box"></div>
+  </body>
+</html>
